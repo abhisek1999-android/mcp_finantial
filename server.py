@@ -13,6 +13,7 @@ Tools available:
   8. get_sensitive_patterns — get known sensitive data patterns
 
 Start:  python -m mcp_server.server
+start: npx @modelcontextprotocol/inspector python server.py
 """
 import json
 import logging
