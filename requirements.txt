@@ -1,0 +1,12 @@
+pypdf
+tiktoken
+sqlitedict
+jinja2
+requests
+python-multipart
+streamlit
+sqlalchemy 
+psycopg2-binary
+mcp
+langchain-groq
+sqlitedict
